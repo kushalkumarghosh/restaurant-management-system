@@ -1,8 +1,8 @@
 {
   "private": true,
   "scripts": {
-    "dev": "node initiate && node initiate && vite",
-    "build": "node initiate && node initiate && vite build"
+    "dev": "vite",
+    "build": "vite build"
   },
   "devDependencies": {
     "@alpinejs/focus": "^3.10.5",
